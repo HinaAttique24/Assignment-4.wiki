@@ -49,7 +49,7 @@ Ans : **DDL** Stand for data defination language. A **DDL** is a language used t
 
 Ans :  **DML** stand for data manipulating language. **DML** is family of computer language including commands permittind user to manipulate data in data base .  This manipulation involves inserting data into database tables, retrieving existing data, deleting data from existing tables and modifying existing data. 
 
-## Q :3 Diference between DDL and DML.
+## Q :3 Difference between DDL and DML.
 
 **Data Manipulation Language** is a family of computer languages. They are used by computer programs, and/or database users, to manipulate data in a database – that is, insert, delete and update this data in the database.
 
